@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Auto Detailing | Premium Car Care</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0A0A0A;
+            color: #F5F5F5;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://i.redd.it/zqgdxv3f7bab1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 123, 255, 0.3);
+        }
+        .price-card:hover {
+            transform: scale(1.03);
+            border-color: #007BFF;
+        }
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            background-color: rgba(0, 123, 255, 0.05);
+        }
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #0066CC;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-black bg-opacity-90 z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-blue-500 font-bold text-2xl">ELITE<span class="text-white">DETAIL</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-blue-400 hover:text-blue-300 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="#services" class="text-gray-300 hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium">Services</a>
+                        <a href="#pricing" class="text-gray-300 hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium">Pricing</a>
+                        <a href="#testimonials" class="text-gray-300 hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium">Testimonials</a>
+                        <a href="#contact" class="text-gray-300 hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-300 hover:text-white focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center px-4" data-aos="fade">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">Premium Detailing for the Discerning Driver</h1>
+            <p class="text-xl text-gray-300 mb-8">Restore your vehicle's showroom shine with our expert detailing services</p>
+            <a href="#contact" class="btn-primary inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-300">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-white mb-4">Our Services</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">We offer comprehensive detailing packages to suit every vehicle and budget</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-gray-800 rounded-lg p-6 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="droplet" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Hand Wash & Claying</h3>
+                    <p class="text-gray-400 mb-4">Gentle hand wash followed by clay bar treatment to remove embedded contaminants for a perfectly smooth surface.</p>
+                    <a href="#" class="text-blue-500 hover:text-blue-400 font-medium inline-flex items-center">Learn More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card bg-gray-800 rounded-lg p-6 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="sun" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Polishing & Waxing</h3>
+                    <p class="text-gray-400 mb-4">Professional polishing to remove swirl marks and scratches, followed by premium wax application for lasting protection.</p>
+                    <a href="#" class="text-blue-500 hover:text-blue-400 font-medium inline-flex items-center">Learn More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card bg-gray-800 rounded-lg p-6 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="settings" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Wheel & Tire Cleaning</h3>
+                    <p class="text-gray-400 mb-4">Deep cleaning of wheels and tires including brake dust removal, tire dressing for a like-new appearance.</p>
+                    <a href="#" class="text-blue-500 hover:text-blue-400 font-medium inline-flex items-center">Learn More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card bg-gray-800 rounded-lg p-6 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="wind" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Vacuuming & Wiping</h3>
+                    <p class="text-gray-400 mb-4">Thorough vacuuming of all interior surfaces followed by detailed wiping of all panels, controls, and vents.</p>
+                    <a href="#" class="text-blue-500 hover:text-blue-400 font-medium inline-flex items-center">Learn More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="service-card bg-gray-800 rounded-lg p-6 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="zap" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Shampooing & Steam Cleaning</h3>
+                    <p class="text-gray-400 mb-4">Deep cleaning of upholstery and carpets using professional-grade shampooers and steam cleaners.</p>
+                    <a href="#" class="text-blue-500 hover:text-blue-400 font-medium inline-flex items-center">Learn More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="service-card bg-gray-800 rounded-lg p-6 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="briefcase" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Leather Care</h3>
+                    <p class="text-gray-400 mb-4">Specialized cleaning and conditioning of leather surfaces to maintain suppleness and prevent cracking.</p>
+                    <a href="#" class="text-blue-500 hover:text-blue-400 font-medium inline-flex items-center">Learn More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-white mb-4">Pricing Packages</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Choose the perfect detailing package for your vehicle</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Basic Package -->
+                <div class="price-card bg-gray-900 border border-gray-800 rounded-lg p-8 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl font-bold text-white mb-4">Basic</h3>
+                    <div class="text-blue-500 text-4xl font-bold mb-6">$299.99</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Hand Wash & Dry
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Interior Vacuuming
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Window Cleaning
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i data-feather="x" class="w-5 h-5 mr-2 text-red-500"></i> Wax Application
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i data-feather="x" class="w-5 h-5 mr-2 text-red-500"></i> Leather Conditioning
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-primary block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Select Plan</a>
+                </div>
+                
+                <!-- Premium Package -->
+                <div class="price-card bg-gray-900 border-2 border-blue-600 rounded-lg p-8 transition duration-300 transform scale-105" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">MOST POPULAR</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Premium</h3>
+                    <div class="text-blue-500 text-4xl font-bold mb-6">$499.99</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Everything in Basic
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Clay Bar Treatment
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Hand Wax Application
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Interior Wiping
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i data-feather="x" class="w-5 h-5 mr-2 text-red-500"></i> Leather Conditioning
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-primary block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Select Plan</a>
+                </div>
+                
+                <!-- Ultimate Package -->
+                <div class="price-card bg-gray-900 border border-gray-800 rounded-lg p-8 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-2xl font-bold text-white mb-4">Ultimate</h3>
+                    <div class="text-blue-500 text-4xl font-bold mb-6">$899.99</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Everything in Premium
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Full Leather Conditioning
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Bi weekly srevice
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> Engine Bay Cleaning
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i data-feather="check" class="w-5 h-5 mr-2 text-green-500"></i> 12-Month Protection
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-primary block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-white mb-4">Customer Testimonials</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">What our clients say about our services</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-gray-800 rounded-lg p-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="text-white font-semibold">Michael Johnson</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"My car looks better than when I first bought it! The attention to detail is incredible. Worth every penny."</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-gray-800 rounded-lg p-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="text-white font-semibold">Sarah Williams</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"I've tried many detailing services, but EliteDetail is in a league of their own. My SUV has never looked this good!"</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-gray-800 rounded-lg p-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/3" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="text-white font-semibold">David Chen</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Professional, punctual, and perfectionists. They treated my classic car like it was their own. Highly recommend!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-white mb-4">Contact Us</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Ready to give your vehicle the care it deserves? Get in touch today</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="bg-gray-900 rounded-lg p-8" data-aos="fade-right">
+                    <h3 class="text-xl font-semibold text-white mb-6">Send us a message</h3>
+                    <form>
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-300 mb-2">Your Name</label>
+                            <input type="text" id="name" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-300 mb-2">Email Address</label>
+                            <input type="email" id="email" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-6">
+                            <label for="phone" class="block text-gray-300 mb-2">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-6">
+                            <label for="service" class="block text-gray-300 mb-2">Service Interest</label>
+                            <select id="service" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Select a service</option>
+                                <option value="basic">Basic Detail</option>
+                                <option value="premium">Premium Detail</option>
+                                <option value="ultimate">Ultimate Detail</option>
+                                <option value="custom">Custom Service</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-300 mb-2">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Send Message</button>
+                    </form>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <div class="bg-gray-900 rounded-lg p-8 mb-8">
+                        <h3 class="text-xl font-semibold text-white mb-6">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="text-blue-500 mr-4 mt-1">
+                                    <i data-feather="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-medium">Address</h4>
+                                    <p class="text-gray-400">123 Detailing Lane, Suite 100<br>Auto City, AC 12345</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-500 mr-4 mt-1">
+                                    <i data-feather="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-medium">Phone</h4>
+                                    <p class="text-gray-400">(555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-500 mr-4 mt-1">
+                                    <i data-feather="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-medium">Email</h4>
+                                    <p class="text-gray-400">info@elitedetail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-500 mr-4 mt-1">
+                                    <i data-feather="clock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-medium">Hours</h4>
+                                    <p class="text-gray-400">Monday - Friday: 8AM - 6PM<br>Saturday: 9AM - 4PM<br>Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-900 rounded-lg p-8">
+                        <h3 class="text-xl font-semibold text-white mb-6">Follow Us</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">
+                                <i data-feather="facebook" class="w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">
+                                <i data-feather="instagram" class="w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">
+                                <i data-feather="twitter" class="w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">
+                                <i data-feather="youtube" class="w-6 h-6"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-white text-lg font-semibold mb-4">EliteDetail</h3>
+                    <p class="text-gray-400">Premium auto detailing services that bring out the best in your vehicle.</p>
+                </div>
+                <div>
+                    <h3 class="text-white text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">Exterior Detailing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">Interior Detailing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">Ceramic Coating</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300">Paint Correction</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-blue-500 transition duration-300">Home</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-blue-500 transition duration-300">Services</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-blue-500 transition duration-300">Pricing</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-blue-500 transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">Subscribe to receive updates and special offers.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-full">
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-r-lg transition duration-300">
+                            <i data-feather="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2025 EliteDetail. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300 text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300 text-sm">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-300 text-sm">FAQ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            const mobileMenu = document.querySelector('.md\\:hidden + div');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                const expanded = this.getAttribute('aria-expanded') === 'true';
+                this.setAttribute('aria-expanded', !expanded);
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
